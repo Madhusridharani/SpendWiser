@@ -1,4 +1,4 @@
-# SpendWise — Personal Expense Tracker
+# SpendWiser — Personal Expense Tracker
 
 **SpendWise** is a modern, responsive Personal Expense Tracker web application built with **HTML5, CSS3, Vanilla JavaScript, and SQL.js (SQLite in the browser)**. Designed with a clean fintech SaaS aesthetic, all financial records, categories, and monthly budgets are stored and queried using real SQL statements inside an in-browser SQLite WebAssembly database persisted via `localStorage`.
 
